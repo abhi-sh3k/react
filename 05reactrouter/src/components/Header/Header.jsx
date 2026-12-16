@@ -1,5 +1,4 @@
-import React from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink } from 'react-router'
 
 export default function Header() {
     return (
@@ -8,7 +7,7 @@ export default function Header() {
                 <div className="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl">
                     <Link to="/" className="flex items-center">
                         <img
-                            src="https://alexharkness.com/wp-content/uploads/2020/06/logo-2.png"
+                            src="https://media.istockphoto.com/id/1205824927/photo/which-worth-does-have-a-pet.jpg?s=2048x2048&w=is&k=20&c=IcAoqLE1DGGD08Qf0DgmbxzDTrN-lxTVlS46hVkgghE="
                             className="mr-3 h-12"
                             alt="Logo"
                         />
@@ -34,16 +33,52 @@ export default function Header() {
                         <ul className="flex flex-col mt-4 font-medium lg:flex-row lg:space-x-8 lg:mt-0">
                             <li>
                                 <NavLink
-                                    className={(isActive) =>
+                                    className={({ isActive }) =>
                                         `block py-2 pr-4 pl-3 duration-200
                                         ${isActive ? 'text-orange-700' : 'text-gray-800'}
                                          border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
                                     }
+                                    to="/"
                                 >
                                     Home
                                 </NavLink>
                             </li>
-                            
+                            <li>
+                                <NavLink
+                                    className={({ isActive }) =>
+                                        `block py-2 pr-4 pl-3 duration-200
+                                        ${isActive ? 'text-orange-700' : 'text-gray-800'}
+                                         border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
+                                    }
+                                    to="/about"
+                                >
+                                    About
+                                </NavLink>
+                            </li>
+                            <li>
+                                <NavLink
+                                    className={({ isActive }) =>
+                                        `block py-2 pr-4 pl-3 duration-200
+                                        ${isActive ? 'text-orange-700' : 'text-gray-800'}
+                                         border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
+                                    }
+                                    to="/contact"
+                                >
+                                    Contact
+                                </NavLink>
+                            </li>
+                            <li>
+                                <NavLink
+                                    className={({ isActive }) =>
+                                        `block py-2 pr-4 pl-3 duration-200
+                                        ${isActive ? 'text-orange-700' : 'text-gray-800'}
+                                         border-b border-gray-100 hover:bg-gray-50 lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
+                                    }
+                                    to="/users"
+                                >
+                                    Users
+                                </NavLink>
+                            </li>
                             
                         </ul>
                     </div>

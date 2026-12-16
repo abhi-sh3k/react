@@ -1,10 +1,11 @@
-import { useState } from 'react'
 import './App.css'
+import Layout from './Layout.jsx'
 
 function App() {
 
   return (
     <>
+      <Layout />
     </>
   )
 }

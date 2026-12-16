@@ -1,15 +1,14 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 
 export default function Footer() {
     return (
-        <footer className="bg-white border-y">
+        <footer className="shadow border-y">
             <div className="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
                 <div className="md:flex md:justify-between">
                     <div className="mb-6 md:mb-0">
                         <Link to="/" className="flex items-center">
                             <img
-                                src="https://alexharkness.com/wp-content/uploads/2020/06/logo-2.png"
+                                src="https://media.istockphoto.com/id/1205824927/photo/which-worth-does-have-a-pet.jpg?s=2048x2048&w=is&k=20&c=IcAoqLE1DGGD08Qf0DgmbxzDTrN-lxTVlS46hVkgghE="
                                 className="mr-3 h-16"
                                 alt="Logo"
                             />
@@ -18,8 +17,8 @@ export default function Footer() {
                     <div className="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
                         <div>
                             <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase">Resources</h2>
-                            <ul className="text-gray-500 font-medium">
-                                <li className="mb-4">
+                            <ul className="text-gray-500 font-medium flex flex-col gap-3">
+                                <li className="">
                                     <Link to="/" className="hover:underline">
                                         Home
                                     </Link>
@@ -29,12 +28,17 @@ export default function Footer() {
                                         About
                                     </Link>
                                 </li>
+                                <li>
+                                    <Link to="/contact" className="hover:underline">
+                                        Contact
+                                    </Link>
+                                </li>
                             </ul>
                         </div>
                         <div>
                             <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase">Legal</h2>
-                            <ul className="text-gray-500 font-medium">
-                                <li className="mb-4">
+                            <ul className="text-gray-500 font-medium flex flex-col gap-3">
+                                <li className="">
                                     <Link to="#" className="hover:underline">
                                         Privacy Policy
                                     </Link>
