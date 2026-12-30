@@ -138,7 +138,7 @@ function Variables() {
 
     return (
         <div>
-            <h1>Variables var, let and const in JavaScript</h1>
+            <h1>React Fundamentals</h1>
         </div>
     )
 }
